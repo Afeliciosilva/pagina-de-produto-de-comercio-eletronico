@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <link href="https://fonts.googleapis.com/css2?family=Kumbh+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <title>Sneakers - E-commerce Product Page</title>
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="header__logo">
+      <img src="images/logo.svg" alt="Sneakers Logo" width="138" height="20">
+    </div>
+
+    <button class="header__menu-toggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav class="header__nav">
+      <li class="header__nav-item">
+        <a href="#" class="header__nav-link active">Collections</a>
+      </li>
+      <li class="header__nav-item">
+        <a href="#" class="header__nav-link">Men</a>
+      </li>
+      <li class="header__nav-item">
+        <a href="#" class="header__nav-link">Women</a>
+      </li>
+      <li class="header__nav-item">
+        <a href="#" class="header__nav-link">About</a>
+      </li>
+      <li class="header__nav-item">
+        <a href="#" class="header__nav-link">Contact</a>
+      </li>
+    </nav>
+
+    <div class="header__actions">
+      <div class="header__cart">
+        <svg width="22" height="20" xmlns="http://www.w3.org/2000/svg" class="header__cart-icon">
+          <path d="M20.925 3.641H3.863L3.61.816A.896.896 0 002.717 0H.897a.896.896 0 100 1.792h1.97l1.031 11.561c.408 2.901 2.746 5.083 5.684 5.083.963 0 1.882-.18 2.73-.525l3.332 3.332c.552.513 1.3.768 2.025.768a2.8 2.8 0 002.025-.768l10.877-10.877a2.8 2.8 0 00.02-3.957L23.6 3.565c.55-.513 .833-1.228.832-1.962a2.816 2.816 0 00-2.507-2.962zm-1.962 12.438a.896.896 0 01-1.264 0l-10.877-10.877a.896.896 0 000-1.264l10.877-10.877a.896.896 0 011.264 0l10.877 10.877a.896.896 0 010 1.264l-10.877 10.877z" fill="#69707D"/>
+        </svg>
+        <div class="header__cart-count">0</div>
+      </div>
+      <img src="images/image-avatar.png" alt="User Avatar" class="header__avatar" width="50" height="50">
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu__overlay"></div>
+  <nav class="mobile-menu">
+    <button class="mobile-menu__close">
+      <svg width="14" height="15" xmlns="http://www.w3.org/2000/svg">
+        <path d="m11.596.782 2.122 2.122-7.668 7.668 7.668 7.668-2.122 2.122L3.504 12.96.382 16.082-1.74 13.96 1.382 10.838-1.74 7.716 1.382 4.594-1.74 1.472-.618-.65 3.504 2.782 11.172-4.886z" fill="#69707D"/>
+      </svg>
+    </button>
+    <ul class="mobile-menu__list">
+      <li class="mobile-menu__item"><a href="#" class="mobile-menu__link">Collections</a></li>
+      <li class="mobile-menu__item"><a href="#" class="mobile-menu__link">Men</a></li>
+      <li class="mobile-menu__item"><a href="#" class="mobile-menu__link">Women</a></li>
+      <li class="mobile-menu__item"><a href="#" class="mobile-menu__link">About</a></li>
+      <li class="mobile-menu__item"><a href="#" class="mobile-menu__link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Container -->
+  <main class="container">
+    <section class="product">
+      <!-- Product Gallery -->
+      <div class="product__gallery">
+        <div class="product__image-main">
+          <img src="images/image-product-1.jpg" alt="Fall Limited Edition Sneakers">
+          <div class="product__controls">
+            <button class="product__control-btn product__control-btn--previous">
+              <svg width="12" height="18" xmlns="http://www.w3.org/2000/svg">
+                <path d="M11 1 3 9l8 8" stroke="currentColor" stroke-width="3" fill="none" fill-rule="evenodd"/>
+              </svg>
+            </button>
+            <button class="product__control-btn product__control-btn--next">
+              <svg width="13" height="18" xmlns="http://www.w3.org/2000/svg">
+                <path d="m2 1 8 8-8 8" stroke="currentColor" stroke-width="3" fill="none" fill-rule="evenodd"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Lightbox -->
+        <div class="lightbox__overlay"></div>
+        <div class="product__image-main--lightbox">
+          <button class="lightbox__close">
+            <svg width="20" height="20" xmlns="http://www.w3.org/2000/svg">
+              <path d="m16.442 15.659L7.381 6.598m9.06 9.06L6.599 7.381m15.334-13.334a2.828 2.828 0 1 1-4 4m4-4a2.828 2.828 0 0 0-4 4m4-4L3.172 16.172m12.261-12.261l9.9 9.9" stroke="currentColor" stroke-width="3" fill="none" fill-rule="evenodd"/>
+            </svg>
+          </button>
+          <img src="images/image-product-1.jpg" alt="Fall Limited Edition Sneakers">
+          <button class="product__control-btn product__control-btn--previous">
+            <svg width="12" height="18" xmlns="http://www.w3.org/2000/svg">
+              <path d="M11 1 3 9l8 8" stroke="currentColor" stroke-width="3" fill="none" fill-rule="evenodd"/>
+            </svg>
+          </button>
+          <button class="product__control-btn product__control-btn--next">
+            <svg width="13" height="18" xmlns="http://www.w3.org/2000/svg">
+              <path d="m2 1 8 8-8 8" stroke="currentColor" stroke-width="3" fill="none" fill-rule="evenodd"/>
+            </svg>
+          </button>
+        </div>
+
+        <!-- Thumbnails -->
+        <div class="product__thumbnails">
+          <div class="product__thumbnail active">
+            <img src="images/image-product-1-thumbnail.jpg" alt="Product thumbnail 1">
+          </div>
+          <div class="product__thumbnail">
+            <img src="images/image-product-2-thumbnail.jpg" alt="Product thumbnail 2">
+          </div>
+          <div class="product__thumbnail">
+            <img src="images/image-product-3-thumbnail.jpg" alt="Product thumbnail 3">
+          </div>
+          <div class="product__thumbnail">
+            <img src="images/image-product-4-thumbnail.jpg" alt="Product thumbnail 4">
+          </div>
+        </div>
+      </div>
+
+      <!-- Product Details -->
+      <div class="product__details">
+        <p class="product__brand">Sneaker Company</p>
+        <h1 class="product__title">Fall Limited Edition Sneakers</h1>
+        <p class="product__description">
+          These low-profile sneakers are your perfect casual wear companion. Featuring a durable rubber outer sole, they'll withstand everything the weather can offer.
+        </p>
+
+        <div class="product__pricing">
+          <div>
+            <div class="product__price">$125.00</div>
+            <span class="product__discount">50%</span>
+          </div>
+          <div class="product__original-price">$250.00</div>
+        </div>
+
+        <div class="product__actions">
+          <div class="product__quantity">
+            <button class="product__quantity-btn">
+              <svg width="12" height="4" xmlns="http://www.w3.org/2000/svg" fill-rule="evenodd">
+                <path d="M11.357 3.332A.955.955 0 0 0 12 2.646V.988A.957.957 0 0 0 11.043.03H.996A.957.957 0 0 0 .04.988v1.658c0 .346.16.677.442.889l10.875 6.72c.246.152.562.150.805-.005l10.883-6.72z"/>
+              </svg>
+            </button>
+            <span class="product__quantity-value">0</span>
+            <button class="product__quantity-btn">
+              <svg width="12" height="12" xmlns="http://www.w3.org/2000/svg" fill-rule="evenodd">
+                <path d="M12 7.023V4.977h-7.023V.977H4.977v3.999H1.04v2.046h3.937v4.026h2.054V7.023h3.989z"/>
+              </svg>
+            </button>
+          </div>
+          <button class="product__add-to-cart">
+            <svg width="17" height="16" xmlns="http://www.w3.org/2000/svg">
+              <path d="M16.6915026,3.50924268 L3.50357899,3.50924268 L3.15199122,0.499141789 C3.09246445,-0.05139435 2.52794617,-0.518382035 1.97830207,-0.518382035 L0.994623213,-0.518382035 C0.424799704,-0.518382035 0,-0.0974926449 0,0.474247823 C0,0.999772139 0.409474655,1.4486686 0.994623213,1.4486686 L1.97830207,1.4486686 L4.51464457,16.0151496 C4.68344271,17.0504587 5.61203504,17.8008279 6.70674157,17.8008279 L15.0151496,17.8008279 C15.5849649,17.8008279 16.0574288,17.3797385 16.0574288,16.8549161 C16.0574288,16.3247637 15.5849649,15.9010945 15.0151496,15.9010945 L6.70674157,15.9010945 C6.47218343,15.9010945 6.27938576,15.7305326 6.25089605,15.5061322 L5.72160296,11.5522707 L15.4744584,11.5522707 C16.4909263,11.5522707 17.4073764,10.7518995 17.5443525,9.77727169 L18.4231557,3.99495812 C18.5347347,3.32138964 18.0181899,2.70669109 17.3349905,2.70669109 C16.8018893,2.70669109 16.3610238,3.0621036 16.2594807,3.59506244 Z M13.2974019,13.3743541 C12.4347248,13.3743541 11.7668513,14.0286542 11.7668513,14.8728046 C11.7668513,15.7169551 12.4347248,16.3712552 13.2974019,16.3712552 C14.160679,16.3712552 14.8285525,15.7169551 14.8285525,14.8728046 C14.8285525,14.0286542 14.160679,13.3743541 13.2974019,13.3743541 Z M6.27938576,13.3743541 C5.41656872,13.3743541 4.74869525,14.0286542 4.74869525,14.8728046 C4.74869525,15.7169551 5.41656872,16.3712552 6.27938576,16.3712552 C7.14220281,16.3712552 7.81007627,15.7169551 7.81007627,14.8728046 C7.81007627,14.0286542 7.14220281,13.3743541 6.27938576,13.3743541 Z" fill="currentColor"/>
+            </svg>
+            Add to cart
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Cart Modal -->
+  <div class="cart">
+    <div class="cart__header">Cart</div>
+    <div class="cart__content">
+      <p>Your cart is empty.</p>
+    </div>
+    <div class="cart__checkout">
+      <button class="cart__checkout-btn">Checkout</button>
+    </div>
+  </div>
+
+  <footer class="attribution" style="padding: 2rem; color: #68707D; margin-top: 2rem;">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" style="color: #FF7E1D;">Frontend Mentor</a>. 
+    Coded by <a href="#" style="color: #FF7E1D;">Your Name Here</a>.
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
